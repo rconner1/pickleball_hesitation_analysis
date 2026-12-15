@@ -1,5 +1,9 @@
 # The Cost of Indecision: Analyzing Hesitation in Pickleball Rallies
 
+## 📊 Interactive Dashboard
+**[View the Tableau dashboard →](https://public.tableau.com/app/profile/riley.conner/viz/TheCostofIndecision/CostofIndecisionDashboard#1)**
+
+## Files
 ## Overview
 
 This project investigates whether visible player hesitation during doubles pickleball rallies is associated with rally outcomes and the type of error that ends a point.
