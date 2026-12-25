@@ -20,7 +20,7 @@ I manually coded 200 rallies from publicly available Major League Pickleball mat
 - When the serving team did not hesitate, it won 62.7% of rallies. When the serving team hesitated, it won 22.2% of rallies.
 - Logistic regression estimated that server hesitation was associated with a 39.8 percentage point decrease in predicted serving-team win probability.
 - Receiver hesitation was associated with a 20.1 percentage point increase in predicted serving-team win probability.
-- Decision errors were associated with the lowest serving-team win rate at 16.7%, compared with 54.1% for execution errors and 46.9% for positional errors.
+- Decision errors were associated with the lowest serving-team win rate at 16.7%, compared with 47.5% for execution errors and 46.9% for positional errors.
 - Decision errors occurred in longer rallies on average and were more common when the serving team hesitated.
 
 ## Data
