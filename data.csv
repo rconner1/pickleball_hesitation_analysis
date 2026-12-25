@@ -1,0 +1,201 @@
+game id for us,Game ID,Game Types,Rally ID,Serving Team,Receiving Team,Hesitation? (S),Hesitation (R),# of Hesitations (S),# of Hesitations (R),# Total of Shots (S),# Total of Shots (R) ,# Total Shots,Error Type,Did the Serving Team win? 
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,1,St. Louis Shock,Dallas Flash,yes,yes,2,2,4,5,9,positional,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,2,Dallas Flash ,St. Louis Shock,yes,no,1,0,6,6,12,positional ,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,3,Dallas Flash ,St. Louis Shock ,yes,yes,1,1,5,5,10,execution,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,4,St. Louis Shock,Dallas Flash,no,no,0,0,5,5,10,positional ,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,5,St. Louis Shock ,Dallas Flash,no,no,0,0,2,2,4,execution,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,6,St. Louis Shock ,Dallas Flash ,yes,no,1,0,6,5,11,execution,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,7,Dallas Flash ,St. Louis Shock,yes,yes,1,1,9,9,18,decision,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,8,Dallas Flash ,St. Louis Shock ,no,no,0,0,1,1,2,execution,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,9,Dallas Flash ,St. Louis Shock ,yes,no,1,0,3,2,5,positional,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,10,Dallas Flash ,St. Louis Shock,no,yes,0,1,6,5,11,positional ,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,11,Dallas Flash ,St. Louis Shock ,yes,no,1,0,2,2,4,positional ,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,12,St. Louis Shock ,Dallas Flash,no,no,0,0,3,3,6,positional ,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,13,St. Louis Shock ,Dallas Flash ,no,no,0,0,2,2,4,execution ,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,14,St. Louis Shock ,Dallas Flash ,no,no,0,0,10,9,19,decision ,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,15,St. Louis Shock ,Dallas Flash ,yes,no,2,0,5,4,9,execution ,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,16,Dallas Flash ,St. Louis Shock ,yes,yes,3,1,11,10,21,decision,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,17,Dallas Flash ,St. Louis Shock ,no,no,0,0,7,6,13,execution,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,18,St. Louis Shock ,Dallas Flash ,yes,no,1,0,3,3,6,execution,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,19,St. Louis Shock,Dallas Flash ,no,yes,0,1,6,5,11,positional ,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,20,St. Louis Shock ,Dallas Flash ,yes ,no,1,0,5,5,10,execution,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,21,St. Louis Shock ,Dallas Flash ,no,no,0,0,4,4,8,execution ,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,22,St. Louis Shock ,Dallas Flash ,yes,no,1,0,3,3,6,positional ,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,23,Dallas Flash ,St. Louis Shock ,yes,no,1,0,4,4,8,positional ,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,24,St. Louis Shock ,Dallas Flash ,yes,yes,1,1,5,5,10,positional ,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,25,St. Louis Shock ,Dallas Flash ,no,no,0,0,4,3,7,execution,0
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,26,St. Louis Shock ,Dallas Flash ,yes,yes,1,2,6,6,12,execution ,1
+Dallas Flash vs St Louis Shock at St Louis Marathon,1,Womens,27,St. Louis Shock ,Dallas Flash ,no,yes,0,1,3,3,6,execution,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,1,New Jersey 5s ,Columbus Sliders ,yes,no,1,0,2,2,4,execution ,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,2,New Jersey 5s ,Columbus Sliders ,yes,yes,2,1,10,10,20,positional,0
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,3,New Jersey 5s ,Columbus Sliders ,no,yes,0,1,2,2,4,execution,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,4,New Jersey 5s ,Columbus Sliders ,no,yes,0,1,2,1,3,positional,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,5,New Jersey 5s ,Columbus Sliders ,no,yes,0,1,5,4,9,positiion,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,6,New Jersey 5s ,Columbus Sliders ,yes,no,2,0,7,7,14,execution,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,7,New Jersey 5s ,Columbus Sliders ,no,yes,0,1,2,1,3,positional ,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,8,New Jersey 5s ,Columbus Sliders ,no,no,0,0,3,2,5,execution,0
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,9,Columbus Sliders,New Jersey 5s ,no,no,0,0,3,3,6,execution ,0
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,10,Columbus Sliders,New Jersey 5s ,yes,no,1,0,4,4,8,decision,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,11,Columbus Sliders,New Jersey 5s ,no,yes,0,1,9,9,18,decision,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,12,Columbus Sliders,New Jersey 5s ,yes,yes,1,1,7,7,14,positional ,0
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,13,New Jersey 5s ,Columbus Sliders ,no,no,0,0,1,1,2,execution,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,14,New Jersey 5s ,Columbus Sliders ,no,yes,0,1,3,3,6,execution,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,15,New Jersey 5s ,Columbus Sliders ,yes,yes,1,1,7,6,13,positional,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Womens,16,New Jersey 5s ,Columbus Sliders ,yes ,yes,1,2,7,7,14,execution ,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Mens ,17,New Jersey 5s ,Columbus Sliders ,yes,no,2,0,7,7,14,execution ,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Mens ,18,New Jersey 5s ,Columbus Sliders ,yes,no,1,0,3,2,5,positional ,0
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Mens ,19,Columbus Sliders,New Jersey 5s ,no,no,0,0,1,1,2,execution,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Mens ,20,Columbus Sliders,New Jersey 5s ,yes,no,1,0,2,2,4,positional ,1
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Mens ,21,Columbus Sliders,New Jersey 5s ,no,yes,0,1,2,1,3,decision ,0
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Mens ,22,Columbus Sliders,New Jersey 5s ,yes,yes,1,1,8,7,15,execution,0
+Columbus Sliders vs New Jersey 5s at MLP Finals in NYC ,2,Mens ,23,New Jersey 5s ,Columbus Sliders ,yes,no,2,0,3,2,5,positional  ,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,1,Los Angeles,Carolina Hogs,yes, no,1,0,3,2,5,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,2,Carolina Hogs,Los Angeles,yes,yes,1,1,7,7,14,execution,1
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,3,Carolina Hogs,Los Angeles,no,no,0,0,3,2,5,positional,1
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,4,Carolina Hogs,Los Angeles,no,no,0,0,6,6,12,execution,1
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,5,Carolina Hogs,Los Angeles,yes,no,1,0,4,4,8,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,6,Carolina Hogs,Los Angeles,no,no,0,0,1,1,2,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,7,Los Angeles,Carolina Hogs,yes,yes,1,1,7,6,13,execution,1
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,8,Los Angeles,Carolina Hogs,no,yes,0,1,7,6,13,positional,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,9,Los Angeles,Carolina Hogs,no,no,0,0,3,3,6,positional,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,10,Carolina Hogs,Los Angeles,yes,yes,1,1,5,4,9,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,11,Carolina Hogs,Los Angeles,no,no,0,0,5,4,9,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,12,Los Angeles,Carolina Hogs,yes,yes,1,1,7,7,14,execution,1
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,13,Los Angeles,Carolina Hogs,no,no,0,0,4,4,8,execution,1
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,14,Los Angeles,Carolina Hogs,no,yes,0,1,7,6,13,positional,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,15,Carolina Hogs,Los Angeles,no,yes,0,1,3,3,6,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,16,Carolina Hogs,Los Angeles,yes,no,1,0,1,1,2,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,17,Los Angeles,Carolina Hogs,no,no,0,0,2,2,4,execution,1
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,18,Los Angeles,Carolina Hogs,no,no,0,0,4,3,7,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,19,Los Angeles,Carolina Hogs,no,yes,0,1,11,11,22,positional,1
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,20,Los Angeles,Carolina Hogs,no,no,0,0,5,5,10,execution,1
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,21,Carolina Hogs,Los Angeles,no,no,0,0,3,3,6,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,22,Los Angeles,Carolina Hogs,no,no,0,0,5,5,10,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,23,Los Angeles,Carolina Hogs,no,no,0,0,2,1,3,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,24,Los Angeles,Carolina Hogs,no,no,0,0,4,4,8,execution,0
+Carolina Hogs vs Los Angeles Mad Drops at the Edward Jones MLP Cup,3,Womens,25,Carolina Hogs,Los Angeles,yes,yes,2,1,14,14,28,positional,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,1,New Jersey,St. Louis Shock,no,no,0,0,5,4,9,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,2,St. Louis Shock,New Jersey,yes,no,1,0,3,2,5,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,3,St. Louis Shock,New Jersey,yes,yes,1,1,8,7,15,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,4,New Jersey,St. Louis Shock,no,no,0,0,5,4,9,execution,1
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,5,New Jersey,St. Louis Shock,no,yes,0,1,7,6,13,execution,1
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,6,New Jersey,St. Louis Shock,no,no,0,0,5,5,10,execution,1
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,7,New Jersey,St. Louis Shock,no,no,0,0,2,1,3,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,8,New Jersey,St. Louis Shock,no,yes,0,1,2,1,3,positional,1
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,9,St. Louis Shock,New Jersey,no,no,0,0,1,1,2,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,10,St. Louis Shock,New Jersey,yes,no,1,0,3,3,6,positional,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,11,New Jersey,St. Louis Shock,no,no,0,0,8,7,15,execution,1
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,12,New Jersey,St. Louis Shock,yes,no,1,0,3,2,5,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,13,New Jersey,St. Louis Shock,no,no,0,0,4,3,7,positional,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,14,St. Louis Shock,New Jersey,no,no,0,0,4,4,8,execution,1
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,15,St. Louis Shock,New Jersey,no,no,0,0,2,2,4,positional,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,16,St. Louis Shock,New Jersey,yes,yes,1,1,5,5,10,positional,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,17,St. Louis Shock,New Jersey,no,no,0,0,2,2,4,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,18,New Jersey,St. Louis Shock,yes,yes,2,1,8,8,16,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,19,New Jersey,St. Louis Shock,no,no,0,0,3,3,6,positional,1
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,20,New Jersey,St. Louis Shock,yes,no,1,0,2,2,4,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,21,St. Louis Shock,New Jersey,no,no,0,0,5,4,9,positional,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,22,St. Louis Shock,New Jersey,no,yes,0,1,1,1,2,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,23,New Jersey,St. Louis Shock,no,yes,0,1,2,1,3,execution,1
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,24,New Jersey,St. Louis Shock,no,yes,0,1,5,4,9,execution,0
+St. Louis Shock v New Jersey 5s at the Advil Dallas MLP,4,Womens,25,New Jersey,St. Louis Shock,yes,no,1,0,6,6,12,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,1,Nashville Chefs,Las Vegas Night Owls,no,no,0,0,6,7,13,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,2,Las Vegas Night Owls,Nashville Chefs,no,no,0,0,2,1,3,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,3,Las Vegas Night Owls,Nashville Chefs,yes,no,1,0,3,3,6,positional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,4,Nashville Chefs,Las Vegas Night Owls,no,yes,0,2,6,6,12,executional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,5,Nashville Chefs,Las Vegas Night Owls,yes,no,1,0,7,6,13,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,6,Nashville Chefs,Las Vegas Night Owls,yes,no,1,0,5,4,9,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,7,Las Vegas Night Owls,Nashville Chefs,no,yes,0,1,4,3,7,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,8,Las Vegas Night Owls,Nashville Chefs,yes,no,1,0,4,3,7,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,9,Nashville Chefs,Las Vegas Night Owls,yes,yes,1,1,7,7,14,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,10,Nashville Chefs,Las Vegas Night Owls,no,no,0,0,2,1,3,positional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,11,Las Vegas Night Owls,Nashville Chefs,no,yes,0,1,5,5,10,executional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,12,Las Vegas Night Owls,Nashville Chefs,no,no,0,0,10,9,19,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,13,Las Vegas Night Owls,Nashville Chefs,no,no,0,0,2,1,3,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,14,Las Vegas Night Owls,Nashville Chefs,yes,yes,1,1,7,6,13,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,15,Nashville Chefs,Las Vegas Night Owls,no,yes,0,2,9,8,17,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,16,Nashville Chefs,Las Vegas Night Owls,no,yes,0,1,6,6,12,executional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,17,Nashville Chefs,Las Vegas Night Owls,no,yes,0,1,4,4,8,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,18,Nashville Chefs,Las Vegas Night Owls,yes,yes,1,1,10,10,20,positional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,19,Nashville Chefs,Las Vegas Night Owls,no,no,0,0,2,2,4,executional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,20,Nashville Chefs,Las Vegas Night Owls,no,yes,0,2,11,10,21,decision,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,21,Las Vegas Night Owls,Nashville Chefs,no,no,0,0,3,2,5,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,22,Las Vegas Night Owls,Nashville Chefs,no,yes,0,1,2,1,3,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,23,Nashville Chefs,Las Vegas Night Owls,yes,no,1,0,8,7,15,positional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,24,Nashville Chefs,Las Vegas Night Owls,yes,no,1,0,10,9,19,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,25,Las Vegas Night Owls,Nashville Chefs,yes,yes,2,1,12,11,23,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,26,Las Vegas Night Owls,Nashville Chefs,yes,no,1,0,5,4,9,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,27,Las Vegas Night Owls,Nashville Chefs,no,yes,0,1,10,9,19,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,28,Las Vegas Night Owls,Nashville Chefs,yes,yes,1,2,11,11,22,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,29,Las Vegas Night Owls,Nashville Chefs,no,no,0,0,5,4,9,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,30,Nashville Chefs,Las Vegas Night Owls,no,no,0,0,4,3,7,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,31,Nashville Chefs,Las Vegas Night Owls,no,yes,0,1,2,2,4,executional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,32,Nashville Chefs,Las Vegas Night Owls,yes,yes,1,2,11,10,21,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,33,Nashville Chefs,Las Vegas Night Owls,yes,no,1,0,9,9,18,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,34,Las Vegas Night Owls,Nashville Chefs,no,no,0,0,2,2,4,positional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,35,Las Vegas Night Owls,Nashville Chefs,yes,yes,3,2,15,14,29,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,36,Nashville Chefs,Las Vegas Night Owls,no,yes,0,1,15,14,29,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,37,Nashville Chefs,Las Vegas Night Owls,no,no,0,0,4,4,8,positional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,38,Las Vegas Night Owls,Nashville Chefs,no,no,0,0,2,1,3,executional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,39,Las Vegas Night Owls,Nashville Chefs,yes,no,1,0,9,8,17,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,40,Las Vegas Night Owls,Nashville Chefs,no,no,0,0,4,3,7,positional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,41,Las Vegas Night Owls,Nashville Chefs,yes,no,1,0,6,5,11,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,42,Nashville Chefs,Las Vegas Night Owls,no,yes,0,1,6,6,12,executional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,43,Nashville Chefs,Las Vegas Night Owls,yes,no,2,0,9,8,17,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,44,Nashville Chefs,Las Vegas Night Owls,yes,no,1,0,11,11,22,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,45,Las Vegas Night Owls,Nashville Chefs,yes,yes,1,1,7,7,14,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,46,Las Vegas Night Owls,Nashville Chefs,no,yes,0,1,4,4,8,executional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,47,Las Vegas Night Owls,Nashville Chefs,no,no,0,0,2,1,3,executional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,48,Nashville Chefs,Las Vegas Night Owls,no,yes,0,1,5,5,10,executional,1
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,49,Nashville Chefs,Las Vegas Night Owls,yes,no,1,0,4,4,8,positional,0
+Nashville Chefs vs Las Vegas Night Owls at the MLP ,5,Womens,50,Nashville Chefs,Las Vegas Night Owls,no,yes,0,1,8,7,15,positional,1
+Patriquin vs Tardío Hanoi Cup Bronze,6,Both,1,Patriquin,Tardio,yes,no,1,0,6,5,11,Positional,0
+Patriquin vs Tardío Hanoi Cup Bronze,6,Both,2,Patriquin,Tardio,no,no,0,0,3,3,6,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,6,Both,3,Tardio,Patriquin,yes,yes,1,1,8,8,16,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,6,Both,4,Tardio,Patriquin,no,yes,0,1,5,5,10,Potional,1
+Patriquin vs Tardío Hanoi Cup Bronze,6,Both,5,Patriquin,Tardio,yes,no,2,0,7,6,13,Execution,0
+Patriquin vs Tardío Hanoi Cup Bronze,6,Both,6,Patriquin,Tardio,no,no,0,0,2,2,4,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,6,Both,7,Tardio,Patriquin,yes,yes,1,1,9,9,10,Execution,0
+Patriquin vs Tardío Hanoi Cup Bronze,6,Both,8,Tardio,Patriquin,no,no,0,0,2,2,4,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,9,Patriquin,Tardio,yes,no,1,0,7,6,13,Positional,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,10,Patriquin,Tardio,no,no,0,0,3,3,6,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,11,Tardio,Patriquin,yes,yes,1,1,10,10,20,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,12,Tardio,Patriquin,no,yes,0,1,6,6,12,Positional,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,13,Patriquin,Tardio,yes,no,2,0,8,7,15,Execution,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,14,Patriquin,Tardio,no,no,0,0,2,2,4,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,15,Tardio,Patriquin,yes,yes,1,1,9,8,17,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,16,Tardio,Patriquin,no,no,0,0,4,4,8,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,17,Patriquin,Tardio,yes,no,1,0,4,3,7,Positional,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,18,Patriquin,Tardio,no,no,0,0,2,2,4,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,19,Tardio,Patriquin,yes,yes,1,1,5,5,10,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,20,Tardio,Patriquin,no,yes,0,1,3,3,6,Positional,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,21,Patriquin,Tardio,yes,no,2,0,5,4,9,Execution,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,22,Patriquin,Tardio,no,no,0,0,2,1,3,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,23,Tardio,Patriquin,yes,yes,1,1,6,5,11,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,24,Tardio,Patriquin,no,no,0,0,1,1,2,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,25,Patriquin,Tardio,yes,no,2,0,5,5,10,Execution,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,26,Patriquin,Tardio,yes,yes,1,1,6,6,12,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,27,Tardio,Patriquin,no,yes,0,1,4,3,7,Positional,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,28,Patriquin,Tardio,yes,no,2,0,5,5,10,Execution,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,29,Patriquin,Tardio,no,no,0,0,1,1,2,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,30,Tardio,Patriquin,yes,no,1,0,5,4,9,Positional,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,31,Patriquin,Tardio,no,no,0,0,2,1,3,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,32,Tardio,Patriquin,yes,yes,1,1,6,5,11,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,33,Tardio,Patriquin,no,yes,0,1,3,3,6,Positional,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,34,Patriquin,Tardio,yes,no,2,0,5,5,10,Execution,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,35,Patriquin,Tardio,yes,no,1,0,4,5,9,Positional,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,36,Patriquin,Tardio,no,no,0,0,2,2,4,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,37,Tardio,Patriquin,yes,yes,1,1,6,6,12,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,38,Tardio,Patriquin,no,yes,0,1,3,4,7,Positional,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,39,Patriquin,Tardio,yes,no,2,0,5,5,10,Execution,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,40,Patriquin,Tardio,no,no,0,0,1,2,3,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,41,Tardio,Patriquin,yes,yes,1,1,7,6,13,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,42,Tardio,Patriquin,no,no,0,0,2,2,4,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,43,Patriquin,Tardio,yes,no,1,0,5,4,9,Positional,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,44,Patriquin,Tardio,no,no,0,0,2,2,4,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,45,Tardio,Patriquin,yes,yes,1,1,6,7,13,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,46,Tardio,Patriquin,no,yes,0,1,4,3,7,Positional,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,47,Patriquin,Tardio,yes,no,2,0,5,5,10,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,48,Patriquin,Tardio,no,no,0,0,1,2,3,Execution,1
+Patriquin vs Tardío Hanoi Cup Bronze,7,,49,Tardio,Patriquin,yes,yes,1,1,7,6,13,Decision,0
+Patriquin vs Tardío Hanoi Cup Bronze,7,,50,Tardio,Patriquin,no,no,0,0,2,2,4,Execution,1
